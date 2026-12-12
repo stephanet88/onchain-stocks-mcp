@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-02",
+  "generatedAt": "2026-12-07",
   "tokens": [
     {
       "symbol": "AAPL",
@@ -34,14 +34,6 @@
       "redeemable": "cash_redeemable"
     },
     {
-      "symbol": "AMBR",
-      "name": "Amber",
-      "issuer": "Backed (xStock)",
-      "mint": "XsaQTCgebC2KPbf27KUhdv5JFvHhQ4GDAPURwrEhAzb",
-      "decimals": 8,
-      "redeemable": "cash_redeemable"
-    },
-    {
       "symbol": "AMC",
       "name": "AMC Entertainment",
       "issuer": "Backpack Securities",
@@ -56,6 +48,14 @@
       "mint": "AMD8XwJXgQ9WV45Wyj9yFLejxzf2J6VM1PJY8bJEjeES",
       "decimals": 6,
       "redeemable": "share_redeemable"
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "issuer": "Ondo",
+      "mint": "14diAn5z8kjrKwSC8WLqvBqqe5YmihJhjxRxd8Z6ondo",
+      "decimals": 9,
+      "redeemable": "cash_redeemable"
     },
     {
       "symbol": "AMZN",
@@ -90,7 +90,23 @@
       "redeemable": "not_redeemable"
     },
     {
-      "symbol": "ANTHROPIC",
+      "symbol": "ANT",
+      "name": "Anthropic",
+      "issuer": "Backed (xStock)",
+      "mint": "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL",
+      "decimals": 8,
+      "redeemable": "cash_redeemable"
+    },
+    {
+      "symbol": "ANT",
+      "name": "Anthropic",
+      "issuer": "Backpack Securities",
+      "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+      "decimals": 6,
+      "redeemable": "share_redeemable"
+    },
+    {
+      "symbol": "ANT",
       "name": "Anthropic",
       "issuer": "PreStocks",
       "mint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
@@ -100,9 +116,9 @@
     {
       "symbol": "APP",
       "name": "AppLovin",
-      "issuer": "Ondo",
-      "mint": "14Z8rQQe2Aza33YgEUmj3g3QGNz8DXLiFPuCnsD1ondo",
-      "decimals": 9,
+      "issuer": "Backed (xStock)",
+      "mint": "XsPdAVBi8Zc1xvv53k4JcMrQaEDTgkGqKYeh7AYgPHV",
+      "decimals": 8,
       "redeemable": "cash_redeemable"
     },
     {
@@ -188,6 +204,14 @@
     {
       "symbol": "BMNR",
       "name": "Bitmine",
+      "issuer": "Backed (xStock)",
+      "mint": "XsrBCwaH8c46xiqXBChzobgufRKxQxAWUWbndgBNzFn",
+      "decimals": 8,
+      "redeemable": "cash_redeemable"
+    },
+    {
+      "symbol": "BMNR",
+      "name": "Bitmine",
       "issuer": "Ondo",
       "mint": "MYXqkDYbzr7vjXAz2BapR4AiYRXzoikGirrLoRzondo",
       "decimals": 9,
@@ -200,6 +224,14 @@
       "mint": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
       "decimals": 8,
       "redeemable": "cash_redeemable"
+    },
+    {
+      "symbol": "BRK.B",
+      "name": "Berkshire Hathaway",
+      "issuer": "Backpack Securities",
+      "mint": "BRKyxuqqxN4ZdGZ5JfQeP4uUCovKy71zqhLDFC3JXFNk",
+      "decimals": 6,
+      "redeemable": "share_redeemable"
     },
     {
       "symbol": "CAKE",
@@ -239,14 +271,6 @@
       "issuer": "Backed (xStock)",
       "mint": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu",
       "decimals": 8,
-      "redeemable": "cash_redeemable"
-    },
-    {
-      "symbol": "COIN",
-      "name": "Coinbase",
-      "issuer": "Ondo",
-      "mint": "5u6KDiNJXxX4rGMfYT4BApZQC5CuDNrG6MHkwp1ondo",
-      "decimals": 9,
       "redeemable": "cash_redeemable"
     },
     {
@@ -344,14 +368,6 @@
       "mint": "GooGLMvZtJZXHdNZy95RUrAMCCKxV6ghK3qE5ddBgVm5",
       "decimals": 6,
       "redeemable": "share_redeemable"
-    },
-    {
-      "symbol": "GOOGL",
-      "name": "Alphabet",
-      "issuer": "Ondo",
-      "mint": "bbahNA5vT9WJeYft8tALrH1LXWffjwqVoUbqYa1ondo",
-      "decimals": 9,
-      "redeemable": "cash_redeemable"
     },
     {
       "symbol": "GPRO",
@@ -522,6 +538,14 @@
       "redeemable": "share_redeemable"
     },
     {
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "issuer": "Ondo",
+      "mint": "eGGxZwNSfuNKRqQLKaz2hc4QkA2mau7skyxPdj7ondo",
+      "decimals": 9,
+      "redeemable": "cash_redeemable"
+    },
+    {
       "symbol": "LMT",
       "name": "Lockheed",
       "issuer": "Backpack Securities",
@@ -546,10 +570,10 @@
       "redeemable": "share_redeemable"
     },
     {
-      "symbol": "MA",
-      "name": "Mastercard",
+      "symbol": "MARA",
+      "name": "MARA",
       "issuer": "Ondo",
-      "mint": "EsVHcyRxXFJCLMiuYLWhoDygrNe1BJGpYeZ17X7ondo",
+      "mint": "ETCJUmuhs5aY62xgEVWCZ5JR8KPdeXUaJz3LuC5ondo",
       "decimals": 9,
       "redeemable": "cash_redeemable"
     },
@@ -586,12 +610,12 @@
       "redeemable": "cash_redeemable"
     },
     {
-      "symbol": "MP",
-      "name": "MP Materials",
-      "issuer": "Ondo",
-      "mint": "XwFm5GiKPVTvPiEbQpdc6vJbFEpsUXRMf6TcSxnondo",
-      "decimals": 9,
-      "redeemable": "cash_redeemable"
+      "symbol": "MNST",
+      "name": "Monster",
+      "issuer": "Backpack Securities",
+      "mint": "MNSTy46haEN7sEaeXAWBXG6zHaRikCvqf3krAEDzxr2",
+      "decimals": 6,
+      "redeemable": "share_redeemable"
     },
     {
       "symbol": "MRNA",
@@ -610,6 +634,14 @@
       "redeemable": "share_redeemable"
     },
     {
+      "symbol": "MRVL",
+      "name": "Marvell",
+      "issuer": "Ondo",
+      "mint": "FovBwhoV5KQjZCdhoM6jgXYwXLX3F8vgAfvmLH7ondo",
+      "decimals": 9,
+      "redeemable": "cash_redeemable"
+    },
+    {
       "symbol": "MSFT",
       "name": "Microsoft",
       "issuer": "Backed (xStock)",
@@ -624,14 +656,6 @@
       "mint": "MSFThX899B1DddH5jkyMpdArWXzP85VXLYDrbGGcRJM",
       "decimals": 6,
       "redeemable": "share_redeemable"
-    },
-    {
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "issuer": "Ondo",
-      "mint": "FRmH6iRkMr33DLG6zVLR7EM4LojBFAuq6NtFzG6ondo",
-      "decimals": 9,
-      "redeemable": "cash_redeemable"
     },
     {
       "symbol": "MSTR",
@@ -688,6 +712,14 @@
       "mint": "NFLX7qV57zuVxCoHy3s1jiGZyALraLNwttbxdvmYJLJ",
       "decimals": 6,
       "redeemable": "share_redeemable"
+    },
+    {
+      "symbol": "NFLX",
+      "name": "Netflix",
+      "issuer": "Ondo",
+      "mint": "g4KnPrxPLeeKkwvDmZFMtYQPM64eHeShbD55vK6ondo",
+      "decimals": 9,
+      "redeemable": "cash_redeemable"
     },
     {
       "symbol": "NKE",
@@ -748,14 +780,6 @@
     {
       "symbol": "ORCL",
       "name": "Oracle",
-      "issuer": "Backed (xStock)",
-      "mint": "XsjFwUPiLofddX5cWFHW35GCbXcSu1BCUGfxoQAQjeL",
-      "decimals": 8,
-      "redeemable": "cash_redeemable"
-    },
-    {
-      "symbol": "ORCL",
-      "name": "Oracle",
       "issuer": "Ondo",
       "mint": "GmDADFpfwjfzZq9MfCafMDTS69MgVjtzD7Fd9a4ondo",
       "decimals": 9,
@@ -770,28 +794,12 @@
       "redeemable": "cash_redeemable"
     },
     {
-      "symbol": "PEP",
-      "name": "PepsiCo",
-      "issuer": "Ondo",
-      "mint": "gud6b3fYekjhMG5F818BALwbg2vt4JKoow59Md9ondo",
-      "decimals": 9,
-      "redeemable": "cash_redeemable"
-    },
-    {
       "symbol": "PFE",
       "name": "Pfizer",
       "issuer": "Backpack Securities",
       "mint": "PFER6ENqP8r8NF3CqVt4mFowxsin3V5MLidBNQFCC3x",
       "decimals": 6,
       "redeemable": "share_redeemable"
-    },
-    {
-      "symbol": "PFE",
-      "name": "Pfizer",
-      "issuer": "Ondo",
-      "mint": "Gwh9fPsX1qWATXy63vNaJnAFfwebWQtZaVmPko6ondo",
-      "decimals": 9,
-      "redeemable": "cash_redeemable"
     },
     {
       "symbol": "PLTR",
@@ -906,20 +914,12 @@
       "redeemable": "share_redeemable"
     },
     {
-      "symbol": "SNDK",
-      "name": "SanDisk",
+      "symbol": "SPCE",
+      "name": "Virgin Galactic",
       "issuer": "Backed (xStock)",
-      "mint": "Xswbpc8UqU6e1j9QZEWCjBMjyvz4twqD7PCy6j2e7jj",
+      "mint": "Xsgrm4D6VBTfDx5bs7GNdjtmWDgZ8V79r3YpsYwf5py",
       "decimals": 8,
       "redeemable": "cash_redeemable"
-    },
-    {
-      "symbol": "SNDK",
-      "name": "SanDisk",
-      "issuer": "Backpack Securities",
-      "mint": "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH",
-      "decimals": 6,
-      "redeemable": "share_redeemable"
     },
     {
       "symbol": "SPCX",
@@ -1010,6 +1010,14 @@
       "redeemable": "share_redeemable"
     },
     {
+      "symbol": "UNH",
+      "name": "UnitedHealth",
+      "issuer": "Backed (xStock)",
+      "mint": "XszvaiXGPwvk2nwb3o9C1CX4K6zH8sez11E6uyup6fe",
+      "decimals": 8,
+      "redeemable": "cash_redeemable"
+    },
+    {
       "symbol": "V",
       "name": "Visa",
       "issuer": "Ondo",
@@ -1032,14 +1040,6 @@
       "mint": "WENAZ2WyPbmgvUcKfQ8hyMDfBQP9bZ65hsZ5KTFrRGZ",
       "decimals": 6,
       "redeemable": "share_redeemable"
-    },
-    {
-      "symbol": "WMT",
-      "name": "Walmart",
-      "issuer": "Backed (xStock)",
-      "mint": "Xs151QeqTCiuKtinzfRATnUESM2xTU6V9Wy8Vy538ci",
-      "decimals": 8,
-      "redeemable": "cash_redeemable"
     },
     {
       "symbol": "WULF",
