@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.stephanet88/onchain-stocks-mcp",
+  "title": "Onchain Stocks",
+  "description": "What a tokenized stock on Solana really costs, by issuer and size, against the real share.",
+  "repository": {
+    "url": "https://github.com/stephanet88/onchain-stocks-mcp",
+    "source": "github"
+  },
+  "version": "0.3.4",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "onchain-stocks-mcp",
+      "version": "0.3.4",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "TOKENS_API_KEY",
+          "description": "Optional tokens.xyz key. Adds the real share price, search and risk tools.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

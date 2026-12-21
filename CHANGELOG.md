@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.4
+
+- Token list refreshed 2026-12-21 by the weekly job.
+- Listed in the official MCP registry as `io.github.stephanet88/onchain-stocks-mcp`.
+
 ## 0.3.3
 
 - Token list refreshed 2026-11-02 by the weekly job: Visa, AppLovin, Vertiv, MP Materials and more issuers for Alphabet, MicroStrategy and SpaceX added; Moderna, Novo Nordisk and UnitedHealth dropped below the liquidity bar.

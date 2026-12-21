@@ -1,6 +1,7 @@
 {
   "name": "onchain-stocks-mcp",
-  "version": "0.3.3",
+  "version": "0.3.4",
+  "mcpName": "io.github.stephanet88/onchain-stocks-mcp",
   "description": "MCP server: what a tokenized stock on Solana really costs against the real share",
   "license": "MIT",
   "type": "module",
