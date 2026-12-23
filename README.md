@@ -39,7 +39,7 @@ Without a key:
 
 | Tool | Returns |
 |---|---|
-| `list_tokens` | Every token covered (about 130 across 85 stocks): issuer, redeemability, mint |
+| `list_tokens` | Every token covered (about 130 tokens of some 80 stocks): issuer, redeemability, mint |
 | `compare_issuers` | The same buy quoted for every issuer's token of one stock (xStock, Ondo, Backpack...), ranked by price per token. With a key, also vs the real share price |
 | `quote_sizes` | One token quoted at up to 5 sizes, and how much more each size pays per token than the smallest (slippage) |
 
